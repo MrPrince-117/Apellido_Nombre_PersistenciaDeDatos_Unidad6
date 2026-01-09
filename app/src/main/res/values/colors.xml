@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="btAmarillo">#F5D009</color>
+    <color name="fondoNaranja">#FFA000</color>
+
+
+    <color name="fondoRojo">#C53A3A</color>
+    <color name="btTomate">#C53A3A</color>
+</resources>
